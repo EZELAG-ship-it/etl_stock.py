@@ -40,3 +40,16 @@ if __name__ == '__main__':
     reporte_excel()
 
 
+#instrucciones de uso
+
+
+1. pip install pandas openxy
+
+2. creo ventas.csv con:
+   producto,cantidad,precio\nLech
+   e,10,150\nPan,5,80
+
+3. python_etl.py
+
+4. Te genera un reporte_20260602.xlsx
+   con totales
